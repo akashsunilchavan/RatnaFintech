@@ -4,7 +4,7 @@ import { Briefcase, Building2, Car, Home, UserRound } from 'lucide-react'
 export const company = {
   name: 'Ratna Fintech',
   tagline: 'Your Financial Growth Partner',
-  contactPerson: 'Rohit Kadam',
+  contactPerson: 'Siddhesh Thorat',
   phone: '7796796809',
   whatsapp: '917796796809',
   email: 'ratna.fintech@gmail.com',
